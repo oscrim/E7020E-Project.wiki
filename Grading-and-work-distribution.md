@@ -11,4 +11,4 @@ Extend functionality of LCD screen. Additional information to be displayed. Impr
 
 **Work distribution**: 
 
-Valentine and Lucas hardware focused, Carl and Oscar software focused. To be discussed.
+Valentin and Lucas hardware focused, Carl and Oscar software focused. To be discussed.
