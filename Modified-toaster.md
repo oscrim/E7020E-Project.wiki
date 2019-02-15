@@ -1,2 +1,1 @@
-We are creating a modified toaster, this page is a short introduction and presentation of additional toaster functionality.
-
+We are creating a modified toaster with some additional functionality. The toaster will feature a LCD display that will show relevant info such as temperature, time, a popup when the bread is done etc..
