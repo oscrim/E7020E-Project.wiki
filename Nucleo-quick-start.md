@@ -20,4 +20,4 @@ when you've installed the requiered software start by creating a project folder 
 
 Open the project in vscode and open the cargo.toml file. Under the stm32f4xx-hal dependencies specification it will specify version 0.2.8 but if you like me have version 0.3.0 you have to modify this to say 0.3.0 instead.
 
-Open the terminal and navigate to the project folder to which you've cloned to git project. Enter command `$ rustup target add thumbv7em-none-eabihf`. 
+Open the terminal and navigate to the project folder to which you've cloned to git project. Enter command `$ rustup target add thumbv7em-none-eabihf`. After this just follow the instructions in the readme file.
